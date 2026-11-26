@@ -1,17 +1,39 @@
-# weather_app
+# 🌤️ Flutter Weather Application
 
-A new Flutter project.
+A modern, cross-platform weather forecast application built using **Flutter** and **Dart**. Powered by the OpenWeatherMap API, it features real-time weather tracking, 5-day forecasting, dynamic Lottie animations, and local data caching for offline support.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Key Features
+* **Current Weather & Location:** Fetch real-time weather data based on the user's GPS location (`Geolocator`) or by searching any city globally.
+* **5-Day Forecasting:** Detailed daily temperature trends and weather conditions presented in an interactive horizontal list.
+* **Dynamic Backgrounds & Animations:** Smooth **Lottie animations** and adaptive gradient backgrounds that shift dynamically according to weather conditions (Clear, Rain, Snow, Thunderstorm, Clouds).
+* **Local Caching (`SharedPreferences`):** Automatically caches the last searched city and weather data to ensure fast loading and offline accessibility.
+* **State Management (`Provider`):** Clean and reactive state management architecture handling loading states, errors, and UI updates seamlessly.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 📱 App Screenshots
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| Home & Current Weather | City Search & GPS | Weather Details |
+| :---: | :---: | :---: |
+| ![Home](Screenshot_20261126-194956.jpg) | ![Search](Screenshot_20261126-195005.jpg) | ![Details](Screenshot_20261126-195405.jpg) |
+
+---
+
+## 🛠️ Tech Stack & Architecture
+* **Framework:** Flutter
+* **Programming Language:** Dart
+* **State Management:** Provider
+* **Networking & APIs:** HTTP package, OpenWeatherMap API, `flutter_dotenv` for secure API key management.
+* **Location & Sensors:** Geolocator, Geocoding
+* **UI & Assets:** Lottie Animations, Material Design
+
+---
+
+## 🚀 How to Run
+1. Ensure you have the **Flutter SDK** installed on your system.
+2. Clone this repository or download it as a ZIP.
+3. Create a `.env` file in the root directory and add your OpenWeatherMap API key:
+   ```env
+   API_KEY=your_api_key_here
